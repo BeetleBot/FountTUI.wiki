@@ -66,7 +66,7 @@ cargo install fount
 cargo install fount
 ```
 
-Works with **Windows Terminal**, **Alacritty**, or any modern terminal emulator. The legacy `cmd.exe` is not recommended.
+Works with **Windows Terminal** or any modern terminal emulator. The legacy `cmd.exe` is not recommended.
 
 ---
 
@@ -76,7 +76,7 @@ Works with **Windows Terminal**, **Alacritty**, or any modern terminal emulator.
 fount --version
 ```
 
-Should print: `fount 0.8.6`
+Should print: `fount [version number]`
 
 ---
 

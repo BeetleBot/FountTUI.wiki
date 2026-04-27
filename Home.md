@@ -38,7 +38,7 @@ When you launch Fount with no arguments, you are greeted by the **Home Screen** 
 | **[[Writing Sprints]]** | Timed writing sessions to boost your productivity. |
 | **[[Snapshots]]** | Automated backups, browsing history, and restoring previous versions. |
 | **[[Production Tools]]** | Scene numbering, production lock, and title page management. |
-| **[[Export and Reports]]** | Exporting to PDF, Fountain, and generating CSV/TXT reports. |
+| **[[Export and Reports]]** | Exporting to PDF, Fountain, and generating CSV reports. |
 | **[[Themes]]** | Available themes and how to create your own with TOML. |
 | **[[Configuration]]** | The `fount.conf` file, all options, and command-line flags. |
 | **[[FAQ]]** | Frequently asked questions and troubleshooting tips. |
