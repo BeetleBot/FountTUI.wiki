@@ -12,7 +12,7 @@ When you launch Fount without specifying a file, you land on the **Home Screen**
 |:----|:-------|
 | `n` | **New File** — Create a fresh, empty screenplay buffer. |
 | `o` | **Open File** — Browse your filesystem with the built-in file picker. |
-| `t` | **Tutorial** — Load an interactive screenplay that teaches you Fount's features. |
+| `t` | **Tutorial** — Load *The Codebreaker's Manuscript*, an interactive story that teaches you Fount's features. |
 | `q` | **Quit** — Exit Fount. |
 
 Below the main options, you'll see your **Recent Files** (up to 5). Use the arrow keys to highlight one and press `Enter` to reopen it.
