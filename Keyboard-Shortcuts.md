@@ -109,6 +109,8 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 
 ### Shortcuts Help (`F1`)
 
+The help screen is **responsive** and will automatically switch between 1, 2, or 3 columns based on your terminal width.
+
 | Shortcut | Action |
 |:---------|:-------|
 | `/` | Start searching within shortcuts |
