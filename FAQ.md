@@ -145,7 +145,7 @@ Yes! Fount is a terminal application — it works perfectly over SSH connections
 
 - Press `F1` in the editor for the searchable shortcuts cheat sheet
 - Select "Tutorial" from the Home Screen for a guided walkthrough via *The Codebreaker's Manuscript*.
-- File issues on [GitHub](https://github.com/BeetleBot/FountTUI/issues)
+- File issues on [GitHub](https://github.com/BeetleBot/FountCLI/issues)
 
 ---
 
