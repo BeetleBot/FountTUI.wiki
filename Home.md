@@ -23,6 +23,15 @@ When you launch Fount with no arguments, you are greeted by the **Home Screen** 
 
 ---
 
+## ✨ Latest Highlights (v0.8.7)
+
+- **Locked Folder Workflow**: Navigate to your folder, press `Tab` to lock it, and save instantly. No more accidental navigation while typing.
+- **Structural Metadata Export**: Include your **Sections** and **Synopses** in PDF exports with professional styling (Italic Synopses, Bold Uppercase Sections).
+- **Sticky Scene Headings**: Always know where you are with the current scene name pinned to your status bar.
+- **Live Navigator Preview**: Peek at scenes while you browse the navigator; the editor scrolls along with you!
+
+---
+
 ## Wiki Contents
 
 | Page | Description |

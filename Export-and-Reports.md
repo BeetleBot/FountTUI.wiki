@@ -16,9 +16,11 @@ The pane has 7 options, navigable with `Up`/`Down` and toggled with `Enter`/`Spa
 | 2 | **Paper Size** | Toggle between `A4` and `Letter` |
 | 3 | **Bold Headings** | Toggle bold scene headings in exports |
 | 4 | **Mirror Scene Numbers** | Toggle scene numbers on the right margin (`Export Only` or `Off`) |
-| 5 | **Export Script** | Save the script in the selected format via file picker |
-| 6 | **Report Format** | Cycle between report types (see below) |
-| 7 | **Export Report** | Save the report in the selected format via file picker |
+| 5 | **Include Sections** | Toggle including structural sections in PDF export |
+| 6 | **Include Synopses** | Toggle including synopses in PDF export (italics) |
+| 7 | **Export Script** | Save the script in the selected format via file picker |
+| 8 | **Report Format** | Cycle between report types (see below) |
+| 9 | **Export Report** | Save the report in the selected format via file picker |
 
 Press `Esc` to close the pane.
 
@@ -33,6 +35,8 @@ Exports a properly formatted screenplay PDF with:
 - Page numbers
 - Scene numbers (if enabled)
 - Bold scene headings (if enabled)
+- **Sections** rendered in BOLD UPPERCASE (if enabled)
+- **Synopses** rendered in *italics* (if enabled)
 - Title page (if present)
 
 ### Fountain

@@ -37,6 +37,7 @@ Displays real-time statistics:
 - **L** — Total line count
 - **Page** — Current estimated page number
 - **Position** — Current `line:column`
+- **Sticky Scene Heading** — The name of the scene you are currently writing is always visible in the center of the status bar.
 
 The status bar also shows feedback messages from commands (e.g., "Saved", "Match 3 of 7").
 
@@ -87,6 +88,17 @@ As you type character names or scene locations, Fount learns from your script. W
 This works for:
 - **Character names** — After you've typed a character once, Fount suggests them everywhere.
 - **Scene locations** — Fount remembers your `INT.` / `EXT.` locations for fast entry.
+
+---
+
+## Navigation: The Scene Navigator
+
+Press `Ctrl+H` to open the Scene Navigator sidebar. 
+
+- **Live Preview**: As you move through the list with `Up`/`Down`, the main editor **automatically scrolls** to that scene in the background. This allows you to quickly peek at other parts of your script without committing to the jump.
+- **Synopses**: View the synopsis for each scene directly in the sidebar to understand your story's flow at a glance.
+- **Jump**: Press `Enter` to jump to the selected scene and close the navigator.
+- **Cancel**: Press `Esc` to snap back to your original position.
 
 ---
 

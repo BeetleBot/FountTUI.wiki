@@ -161,4 +161,24 @@ The help screen is **responsive** and will automatically switch between 1, 2, or
 
 ---
 
+### File Picker (Save / Export)
+
+| Shortcut | Action |
+|:---------|:-------|
+| `Up` / `Down` | Navigate through files and folders |
+| `Enter` | **(Free Mode)** Open folder or pick file name |
+| `Tab` | **Lock Folder** — Clears input and enters Naming Mode |
+| `Enter` | **(Locked Mode)** Save file with current name to locked folder |
+| `Backspace` | (Free Mode) Go up one directory |
+| `Esc` | Close the picker and return to editor |
+
+#### Overwrite Confirmation
+| Shortcut | Action |
+|:---------|:-------|
+| `Left` / `Right` | Switch between **YES** and **NO** |
+| `Enter` | Confirm selection |
+| `y` / `n` | Quick confirm (Yes / No) |
+
+---
+
 **Next:** [[Commands]] — Full reference for every `/` command.
