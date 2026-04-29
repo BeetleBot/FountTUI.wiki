@@ -4,25 +4,39 @@ Fount provides a comprehensive export system for getting your screenplay out of 
 
 ---
 
-## Opening the Export Pane
+## Opening the Export Modal
 
-Press `Ctrl+E` or type `/export` to open the Export Pane.
+Press `Ctrl+E` or type `/export` to open the **Export Modal**.
 
-The pane has 7 options, navigable with `Up`/`Down` and toggled with `Enter`/`Space`:
+The modal is divided into two tabs: **1. Screenplay** and **2. Reports**. You can switch between them using `Left`/`Right` arrows or the number keys `1` and `2`.
 
-| # | Option | Description |
-|:--|:-------|:------------|
-| 1 | **Export Format** | Cycle between `PDF`, `Fountain` |
-| 2 | **Paper Size** | Toggle between `A4` and `Letter` |
-| 3 | **Bold Headings** | Toggle bold scene headings in exports |
-| 4 | **Mirror Scene Numbers** | Toggle scene numbers on the right margin (`Export Only` or `Off`) |
-| 5 | **Include Sections** | Toggle including structural sections in PDF export |
-| 6 | **Include Synopses** | Toggle including synopses in PDF export (italics) |
-| 7 | **Export Script** | Save the script in the selected format via file picker |
-| 8 | **Report Format** | Cycle between report types (see below) |
-| 9 | **Export Report** | Save the report in the selected format via file picker |
+### 1. Screenplay Tab
+Contains formatting options for your script. Navigate with `Up`/`Down` and toggle/cycle with `Enter`/`Space`:
 
-Press `Esc` to close the pane.
+| Option | Description |
+|:-------|:------------|
+| **Export Format** | Cycle between `PDF`, `Fountain`, `FDX` (coming soon) |
+| **Paper Size** | Toggle between `A4` and `Letter` |
+| **Document Font** | Toggle between `Courier Prime` and `Courier Prime Sans` |
+| **Bold Headings** | Toggle bold scene headings in PDF |
+| **Scene Numbers** | Toggle scene numbers on margins (`Export Only` or `Off`) |
+| **Include Sections** | Toggle structural sections (rendered in Bold) |
+| **Include Synopses** | Toggle synopses (rendered in Bold Italics) |
+| **Title Page** | Toggle inclusion of the title page |
+| **[ EXPORT ]** | Save the script via file picker |
+
+> [!TIP]
+> Setting the **Document Font** to `Courier Prime Sans` will render the entire document (including Sections and Synopses) in the Sans-serif variant for a modern look.
+
+### 2. Reports Tab
+Contains analytical exports for production planning:
+
+| Option | Description |
+|:-------|:------------|
+| **Report Type** | Cycle between available reports (Scene List, Character Report, etc.) |
+| **[ EXPORT ]** | Save the report via file picker |
+
+Press `Esc` to close the modal.
 
 ---
 

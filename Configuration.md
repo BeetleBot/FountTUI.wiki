@@ -104,6 +104,7 @@ set heading_spacing 2
 | `export_format` | `"pdf"` | Default export format: `"pdf"`, `"fountain"` |
 | `report_format` | `"csv_scene"` | Default report format |
 | `include_title_page` | **set** | Include the title page in exports |
+| `export_font` | `"courier_prime"` | Document font: `"courier_prime"` or `"courier_prime_sans"` |
 
 ---
 
@@ -168,6 +169,7 @@ fount [OPTIONS] [FILES...]
 | `--force-scene-numbers` | Force scene numbers in export |
 | `--export-bold-scene-headings` | Bold headings in export |
 | `--include-title-page` | Include title page |
+| `--export-font <FONT>` | PDF Font: `courier_prime`, `courier_prime_sans` |
 
 ---
 
