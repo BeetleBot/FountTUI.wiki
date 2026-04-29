@@ -1,6 +1,6 @@
 # Themes
 
-Fount ships with 14 built-in themes and supports custom user themes via TOML files.
+Fount ships with 15 built-in themes and supports custom user themes via TOML files.
 
 ---
 
@@ -45,6 +45,7 @@ Press `Ctrl+P`, navigate to the Theme option, and press `Enter` to cycle through
 | **Tokyo Night** | Enki | Neon-inspired dark theme |
 | **Rose Pine** | Rosé Pine | Elegant, low-contrast dark theme |
 | **Evergreen** | Fount | Lush forest greens on deep black |
+| **Lilac** | Fount | Soft lavender and lilac pastel palette |
 
 ---
 
