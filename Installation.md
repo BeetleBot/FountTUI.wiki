@@ -62,6 +62,16 @@ cargo install fount
 
 ## Windows
 
+### Windows Package Manager (Winget)
+
+The recommended way on Windows:
+
+```powershell
+winget install BeetleBot.Fount
+```
+
+### Manual (via Cargo)
+
 ```bash
 cargo install fount
 ```
