@@ -22,7 +22,7 @@ paru -S fount-bin
 
 ### Debian / Ubuntu
 
-Download the latest `.deb` package from the [Releases](https://github.com/BeetleBot/FountCLI/releases) page:
+Download the latest `.deb` package from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
 
 ```bash
 sudo dpkg -i fount_0.8.6_amd64.deb
@@ -30,7 +30,7 @@ sudo dpkg -i fount_0.8.6_amd64.deb
 
 ### Fedora / RHEL / openSUSE
 
-Download the latest `.rpm` package from the [Releases](https://github.com/BeetleBot/FountCLI/releases) page:
+Download the latest `.rpm` package from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
 
 ```bash
 sudo rpm -i fount-0.8.6-1.x86_64.rpm
