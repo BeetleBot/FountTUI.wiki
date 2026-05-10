@@ -113,13 +113,14 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 
 ### Shortcuts Help (`F1`)
 
-The help screen is **responsive** and will automatically switch between 1, 2, or 3 columns based on your terminal width.
+The help screen uses a **tabbed category layout** with color-coded key pills. On wide terminals, shortcuts are displayed in two balanced columns.
 
 | Shortcut | Action |
 |:---------|:-------|
-| `/` | Start searching within shortcuts |
-| `Up` / `Down` / `k` / `j` | Scroll the list |
+| `←` / `→` / `h` / `l` / `Tab` | Switch between categories |
+| `↑` / `↓` / `k` / `j` | Scroll the list |
 | `PgUp` / `PgDn` | Scroll by 10 items |
+| `/` | Start searching across all shortcuts |
 | `Home` | Jump to the top |
 | `Esc` / `F1` | Close the help screen |
 
