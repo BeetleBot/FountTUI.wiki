@@ -25,7 +25,7 @@ paru -S fount-bin
 Download the latest `.deb` package from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
 
 ```bash
-sudo dpkg -i fount_0.8.6_amd64.deb
+sudo dpkg -i fount_0.9.4_amd64.deb
 ```
 
 ### Fedora / RHEL / openSUSE
@@ -33,7 +33,7 @@ sudo dpkg -i fount_0.8.6_amd64.deb
 Download the latest `.rpm` package from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
 
 ```bash
-sudo rpm -i fount-0.8.6-1.x86_64.rpm
+sudo rpm -i fount-0.9.4-1.x86_64.rpm
 ```
 
 ---
@@ -62,21 +62,21 @@ cargo install fount
 
 ## Windows
 
-### Windows Package Manager (Winget)
+### Microsoft Store (Recommended)
 
-The recommended way on Windows:
+The easiest and safest way to install Fount on Windows 10 or 11 is via the Microsoft Store. This version is digitally signed and receives automatic updates.
 
-```powershell
-winget install BeetleBot.Fount
-```
+[Get Fount from the Microsoft Store](https://apps.microsoft.com/detail/9nz3hv7n30s2?hl=en-US&gl=IN)
 
 ### Manual (via Cargo)
+
+For developers or advanced users who prefer compiling from source:
 
 ```bash
 cargo install fount
 ```
 
-Works with **Windows Terminal** or any modern terminal emulator. The legacy `cmd.exe` is not recommended.
+Works best with **Windows Terminal**. The legacy `cmd.exe` is not recommended.
 
 ---
 
@@ -86,7 +86,7 @@ Works with **Windows Terminal** or any modern terminal emulator. The legacy `cmd
 fount --version
 ```
 
-Should print: `fount [version number]`
+Should print: `fount 0.9.4`
 
 ---
 

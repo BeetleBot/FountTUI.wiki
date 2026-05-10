@@ -126,6 +126,10 @@ All settings can be toggled with `/set [option]` or set explicitly with `/set [o
 
 When you start typing a command, Fount offers tab-completion for recognized commands and theme names. This makes it faster to type long commands like `/sprintstat` or `/theme tokyonight`.
 
+### Literal / Support
+
+To type a literal `/` character at the beginning of a line (without triggering the command palette), or to use it within a command (like a search term or file path), use `//`. This is useful for searching for literal slashes or specifying complex paths.
+
 ---
 
 **Next:** [[Search and Replace]] — In-depth guide to finding and replacing text.

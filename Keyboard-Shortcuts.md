@@ -16,6 +16,10 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 | `Ctrl+E` | Export pane | Open the export & reports menu |
 | `Ctrl+H` | Scene Navigator | Browse and jump to scenes |
 | `Ctrl+L` | Ensemble | View character stats and scene frequency |
+| `Ctrl+S` | Quick Save | Save current buffer instantly |
+| `Ctrl+O` | Open File | Open the file picker |
+| `Ctrl+N` | New Script | Create a fresh empty buffer |
+| `Ctrl+F` | Search | Activate interactive search mode |
 | `Tab` | Autocomplete | Accept a character name or scene location suggestion |
 
 ---
