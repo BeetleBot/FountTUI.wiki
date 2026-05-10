@@ -25,7 +25,7 @@ paru -S fount-bin
 Download the latest `.deb` package from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
 
 ```bash
-sudo dpkg -i fount_0.9.4_amd64.deb
+sudo dpkg -i fount_vX.X.X_amd64.deb
 ```
 
 ### Fedora / RHEL / openSUSE
@@ -33,7 +33,7 @@ sudo dpkg -i fount_0.9.4_amd64.deb
 Download the latest `.rpm` package from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
 
 ```bash
-sudo rpm -i fount-0.9.4-1.x86_64.rpm
+sudo rpm -i fount-vX.X.X-1.x86_64.rpm
 ```
 
 ---
