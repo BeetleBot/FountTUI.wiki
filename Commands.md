@@ -112,6 +112,16 @@ All settings can be toggled with `/set [option]` or set explicitly with `/set [o
 
 ---
 
+## Revision Mode
+
+| Command | Description |
+|:--------|:------------|
+| `/revision on` | **Turn ON** revision tracking. Modified lines will be marked with `*`. |
+| `/revision off` | **Turn OFF** revision tracking. Existing marks remain, but new edits are not tracked. |
+| `/revision bake` | **Approve** all revisions. Clears all marks and turns off revision mode. |
+
+---
+
 ## Writing Sprints
 
 | Command | Description |

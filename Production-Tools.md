@@ -116,4 +116,22 @@ The Scene Navigator (`Ctrl+H`) will tint the scene entry with the specified colo
 
 ---
 
+## Revision Mode
+
+Revision Mode allows you to track changes in your script after it has been finalized or locked for production.
+
+### Using Revision Mode
+
+-   `/revision on`: Start tracking changes. Every line you edit from this point forward will be marked with a `*` in the right margin of the editor.
+-   `/revision off`: Stop tracking new changes. Existing marks stay visible.
+-   `/revision bake`: "Approved" or "Lock" the current draft. This removes all `*` marks from the script and turns off revision mode.
+
+### Persistence
+Revision markers are saved directly into your `.fountain` file as a hidden metadata block at the end of the file. This ensures that your markers are preserved when you close and reopen the file, while remaining invisible to other Fountain editors.
+
+### PDF Export
+When you export your script to PDF, all revision marks are printed in the right margin, following standard industry practices for production revisions.
+
+---
+
 **Next:** [[Export and Reports]] — Getting your screenplay out of the terminal.
