@@ -11,6 +11,7 @@ When you launch Fount without specifying a file, you land on the **Home Screen**
 | Key | Action |
 |:----|:-------|
 | `n` | **New File** — Create a fresh, empty screenplay buffer. |
+| `s` | **New file with Structure** — Create a screenplay from a structural template (Three-Act, etc.). |
 | `o` | **Open File** — Browse your filesystem with the built-in file picker. |
 | `t` | **Tutorial** — Load *The Codebreaker's Manuscript*, an interactive story that teaches you Fount's features. |
 | `q` | **Quit** — Exit Fount. |
