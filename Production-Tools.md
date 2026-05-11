@@ -146,6 +146,21 @@ Revision markers are saved directly into your `.fountain` file as a hidden metad
 ### PDF Export
 When you export your script to PDF, all revision marks are printed in the right margin, following standard industry practices for production revisions.
 
+## Structure Templates
+
+Structure templates provide predefined story beats to help outline your screenplay.
+
+### Importing a Structure
+
+```
+/structure
+```
+
+Opens the **Structure Picker** modal.
+- Use `Up`/`Down` to navigate templates.
+- **`Enter`**: Imports the selected structure's beats into the **current buffer** at your cursor position (or creates a new buffer if used from the Home screen).
+- **`Shift + Enter`**: Opens the selected structure in a **new buffer**, keeping your current script untouched.
+
 ---
 
 **Next:** [[Export and Reports]] — Getting your screenplay out of the terminal.

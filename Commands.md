@@ -103,6 +103,7 @@ All settings can be toggled with `/set [option]` or set explicitly with `/set [o
 
 | Command | Description |
 |:--------|:------------|
+| `/structure` | Open **Structure Templates** to import story beats. |
 | `/renum` | **Renumber** all scenes sequentially (respects production lock). |
 | `/clearnum` | **Remove** all scene number tags from every heading. |
 | `/injectnum` | **Tag** the current scene with an auto-computed number. |
