@@ -15,7 +15,7 @@ Contains formatting options for your script. Navigate with `Up`/`Down` and toggl
 
 | Option | Description |
 |:-------|:------------|
-| **Export Format** | Cycle between `PDF`, `Fountain`, `FDX` (coming soon) |
+| **Export Format** | Cycle between `PDF` and `Fountain` |
 | **Paper Size** | Toggle between `A4` and `Letter` |
 | **Document Font** | Toggle between `Courier Prime` and `Courier Prime Sans` |
 | **Bold Headings** | Toggle bold scene headings in PDF |
