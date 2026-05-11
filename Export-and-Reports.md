@@ -64,22 +64,30 @@ Exports a clean `.fountain` file — useful for sharing with other Fountain-comp
 Reports are analytical exports for production planning:
 
 ### Scene List (`csv_scene`)
-A CSV file with one row per scene:
-- Scene Number, INT/EXT, Location, Time of Day, Estimated Length (in 8ths of a page)
+A comprehensive CSV with one row per scene:
+- **Scene Number**, **INT/EXT**, **Location**, **Time of Day**
+- **Length** (in 8ths of a page), **Page Number**
+- **Characters** present in the scene, **Synopsis** text
 
 ### Character Report (`csv_char`)
-A CSV file with one row per character:
-- Character Name, Total Dialogue Words, Scenes they appear in
-
-Characters are sorted by dialogue word count (most talkative first).
+A CSV with one row per character, sorted by dialogue volume:
+- **Character Name**, **Dialogue Words**, **Dialogue Blocks**
+- **% of Dialogue** (share of total script dialogue)
+- **Scene Count**, **Scene List**
 
 ### Location Report (`csv_location`)
-A CSV file with one row per unique location:
-- Location, INT/EXT, Time of Day, Scene Numbers
+A CSV with one row per unique location, sorted by frequency:
+- **Location**, **INT/EXT**, **Time of Day**
+- **Appearances** (number of scenes at this location)
+- **Estimated Pages** (total page time at this location)
+- **Scene Numbers**
 
 ### Notes Report (`csv_notes`)
-A CSV file extracting all `[[notes]]` and `/* boneyard */` blocks:
-- Type (Note or Boneyard), Scene, Content
+A CSV extracting all notes, boneyard comments, and inline notes:
+- **Type** (Note, Boneyard, or Inline Note)
+- **Scene**, **Page**, **Line Number**, **Content**
+
+Inline notes (double-bracket text without a `:` key) embedded within action or dialogue lines are also captured.
 
 ### Script Breakdown (`csv_breakdown`)
 A comprehensive production CSV combining scene structure with departmental requirements:
@@ -89,7 +97,7 @@ A comprehensive production CSV combining scene structure with departmental requi
 This report indexes all [[Fountain-Markup#Production-Tags-&-Metadata]] found in your script, providing a complete breakdown for department heads.
 
 ### Dialogue Only (`txt_dialogue`)
-A plain text file containing only character names, parentheticals, and dialogue — useful for actors learning their lines or for dialogue analysis.
+A formatted text file with scene headings as separators, followed by character names, parentheticals, and dialogue — formatted as rehearsal sides for actors.
 
 ---
 
