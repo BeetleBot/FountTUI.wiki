@@ -30,13 +30,6 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 |:---------|:-------|:------------|
 | `Ctrl+Z` | Undo | Revert the last change |
 | `Ctrl+Shift+Z` | Redo | Re-apply the last undone change |
-
----
-
-## Selection & Clipboard
-
-| Shortcut | Action | Description |
-|:---------|:-------|:------------|
 | `Ctrl+A` | Select all | Highlight the entire document |
 | `Shift+Arrow` | Extend selection | Highlight text character-by-character or line-by-line |
 | `Shift+Home` | Select to start | Highlight from cursor to start of line |
@@ -90,7 +83,7 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 
 | Shortcut | Action |
 |:---------|:-------|
-| `Up` / `Down` / `k` / `j` | Navigate scenes |
+| `Up` / `Down` | Navigate scenes |
 | `Enter` | Jump to the selected scene |
 | `Esc` | Close the navigator |
 
@@ -98,7 +91,7 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 
 | Shortcut | Action |
 |:---------|:-------|
-| `Up` / `Down` / `k` / `j` | Navigate characters |
+| `Up` / `Down` | Navigate characters |
 | `Enter` | Expand/collapse character details |
 | `Esc` | Close the sidebar |
 
@@ -106,19 +99,19 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 
 | Shortcut | Action |
 |:---------|:-------|
-| `Up` / `Down` / `k` / `j` | Navigate settings |
+| `Up` / `Down` | Navigate settings |
 | `Enter` / `Space` | Toggle the selected setting |
-| `?` / `h` | Show a description of the current setting |
+| `?` | Show a description of the current setting |
 | `Esc` | Close settings |
 
 ### Shortcuts Help (`F1`)
 
-The help screen uses a **tabbed category layout** with color-coded key pills. On wide terminals, shortcuts are displayed in two balanced columns.
+The help screen uses a **tabbed category layout** with color-coded key pills. 
 
 | Shortcut | Action |
 |:---------|:-------|
-| `←` / `→` / `h` / `l` / `Tab` | Switch between categories |
-| `↑` / `↓` / `k` / `j` | Scroll the list |
+| `←` / `→` / `Tab` | Switch between categories |
+| `↑` / `↓` | Scroll the list |
 | `PgUp` / `PgDn` | Scroll by 10 items |
 | `/` | Start searching across all shortcuts |
 | `Home` | Jump to the top |
@@ -128,10 +121,11 @@ The help screen uses a **tabbed category layout** with color-coded key pills. On
 
 | Shortcut | Action |
 |:---------|:-------|
-| `1` / `2` / `3` | Switch between Pacing, Character, and Scene tabs |
-| `h` / `l` (or `Left` / `Right`) | Switch tabs |
-| `Up` / `Down` / `k` / `j` | Scroll data |
+| `1` / `2` / `3` / `4` | Switch between Pacing, Character, Scene, and Breakdown tabs |
+| `Left` / `Right` | Switch tabs |
+| `Up` / `Down` | Scroll data (Tabs 1-3) or Select scene (Tab 4) |
 | `PgUp` / `PgDn` | Scroll by 10 rows |
+| `/prodtags` | Toggle production tags visibility |
 | `Esc` / `q` | Close X-Ray |
 
 ### Index Cards (`/ic`)
@@ -142,6 +136,7 @@ The help screen uses a **tabbed category layout** with color-coded key pills. On
 | `Shift+Arrows` | Swap/reorder cards |
 | `Enter` | Edit the selected card (heading → synopsis) |
 | `n` | Add a new card after the current one |
+| `Shift+N` | Add a new Section after the current one |
 | `Delete` / `Backspace` | Remove the current card |
 | `Ctrl+Z` / `Ctrl+Shift+Z` | Undo / Redo changes |
 | `/` | Open the command palette |
@@ -151,16 +146,16 @@ The help screen uses a **tabbed category layout** with color-coded key pills. On
 
 | Shortcut | Action |
 |:---------|:-------|
-| `Up` / `Down` / `k` / `j` | Navigate snapshots |
-| `Enter` / `r` | Restore the selected snapshot into the current buffer |
-| `o` | Open the snapshot in a new buffer (for safe comparison) |
+| `Up` / `Down` | Navigate snapshots |
+| `Enter` / `r` | Restore the selected snapshot |
+| `o` | Open the snapshot in a new buffer |
 | `Esc` | Close the snapshots panel |
 
 ### Sprint Stats (`/sprintstat`)
 
 | Shortcut | Action |
 |:---------|:-------|
-| `Up` / `Down` / `k` / `j` | Navigate sprint records |
+| `Up` / `Down` | Navigate sprint records |
 | `e` | Export sprint history to CSV |
 | `Esc` / `q` | Close the stats panel |
 
