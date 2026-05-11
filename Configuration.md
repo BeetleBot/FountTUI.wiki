@@ -49,6 +49,7 @@ set heading_spacing 2
 | `show_page_numbers` | **set** | Show page numbers on the right side |
 | `mirror_scene_numbers` | `"export"` | Mirror scene numbers to the right margin. Values: `"always"`, `"export"`, `"off"` |
 | `hide_markup` | **set** | Hide Fountain markup sigils when the cursor is elsewhere |
+| `show_production_tags` | **unset** | Show departmental metadata tags `[[props: ...]]` in the editor |
 | `highlight_active_action` | **unset** | Highlight the active action line in bright white |
 | `typewriter_mode` | **unset** | Keep the active line vertically centered |
 | `strict_typewriter_mode` | **unset** | Force centering even at the start of the document |

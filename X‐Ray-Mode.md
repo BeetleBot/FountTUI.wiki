@@ -6,20 +6,11 @@ X-Ray mode gives you deep analytical insight into your screenplay's DNA — paci
 
 ## Entering X-Ray Mode
 
-Type `/xray` in the editor. Fount will analyze the entire script and present the data in three tabs.
+Type `/xray` in the editor. Fount will analyze the entire script and present the data in four interactive tabs.
 
 ---
 
-## Tab 1: Pacing Map
-
-Visualizes the **action vs. dialogue ratio** across your script, page by page. This helps you spot sections that are:
-- **Dialogue-heavy** — potential talking-head scenes
-- **Action-heavy** — potential pacing issues
-- **Well-balanced** — the sweet spot
-
----
-
-## Tab 2: Character Analysis
+## Tab 1: Character Analysis
 
 Shows every character in your screenplay ranked by dialogue volume:
 - **Name** — The character's name
@@ -27,24 +18,27 @@ Shows every character in your screenplay ranked by dialogue volume:
 - **Dialogue Lines** — Number of dialogue blocks
 - **Percentage** — Their share of the total dialogue
 
-This helps you identify:
-- Characters who dominate the script
-- Characters who may need more (or less) screen time
-- Imbalances in ensemble casts
+---
+
+## Tab 2: Pacing Map
+
+Visualizes the **action vs. dialogue ratio** across your script, page by page. This helps you spot sections that are dialogue-heavy or action-heavy.
 
 ---
 
 ## Tab 3: Scene Analysis
 
-Lists every scene in your screenplay with:
-- **Scene Label** — The heading text
-- **Scene Number** — If numbered
-- **Page Count** — Estimated length in pages (as a fraction)
-- **Over-Limit Flag** — Scenes that exceed a recommended length
+Lists every scene in your screenplay with estimated page counts. Scenes exceeding 3 pages are flagged to help you manage pacing and schedule length.
 
-This helps with:
-- Identifying scenes that are running too long
-- Planning shooting schedules based on estimated page counts
+---
+
+## Tab 4: Production Breakdown
+
+An interactive, two-pane dashboard for production auditing:
+- **Left Pane:** A scrollable list of all screenplay scenes.
+- **Right Pane:** A detailed breakdown of all production assets for the selected scene (Props, Cast, VFX, etc.).
+
+This tab indexes every [[Fountain-Markup#Production-Tags-&-Metadata]] you've added to your script, providing a granular look at departmental requirements.
 
 ---
 
@@ -52,10 +46,10 @@ This helps with:
 
 | Shortcut | Action |
 |:---------|:-------|
-| `1` / `2` / `3` | Jump directly to Tab 1, 2, or 3 |
-| `Left` / `Right` (or `h` / `l`) | Switch tabs |
-| `Up` / `Down` (or `k` / `j`) | Scroll data within the current tab |
-| `PgUp` / `PgDn` | Scroll by 10 rows |
+| `1` / `2` / `3` / `4` | Jump directly to Tab 1, 2, 3, or 4 |
+| `Left` / `Right` | Switch tabs |
+| `Up` / `Down` | Scroll data (Tabs 1-3) or Select scene (Tab 4) |
+| `PgUp` / `PgDn` | Fast scroll |
 | `Esc` / `q` | Close X-Ray and return to the editor |
 
 ---

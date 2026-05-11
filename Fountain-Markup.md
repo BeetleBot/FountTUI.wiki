@@ -169,23 +169,39 @@ A line beginning with `=` is a synopsis. It appears in the Scene Navigator as a 
 
 ---
 
+## Production Tags & Metadata
+
+Fount extends standard Fountain notes with **Structured Metadata**. Wrap a `key: value` pair in double brackets to track production assets. These are **hidden from screenplay exports** but fully tracked by [[X‐Ray Mode]] and [[Production Tools]].
+
+### Departmental Tags
+| Category | Syntax Example | Use Case |
+|:---------|:---------------|:---------|
+| **Casting** | `[[cast: Edward, Will]]` | Tracking talent present in scene. |
+| **Props** | `[[props: Wedding Ring]]` | Physical objects required for the scene. |
+| **Visual FX** | `[[vfx: CGI Fish]]` | Post-production and digital effects. |
+| **Special FX** | `[[sfx: Smoke, Rain]]` | Practical effects and sound cues. |
+| **Wardrobe** | `[[wardrobe: Tuxedo]]` | Costume and continuity tracking. |
+| **Makeup** | `[[makeup: Scar]]` | Special makeup or prosthetics. |
+| **Music** | `[[music: Accordion]]` | Musical cues and score notes. |
+| **Workflow** | `[[tags: Revised]]` | Custom categorization and state. |
+
+### Scene Coloring
+Use the special `sceneclr` key to explicitly tint scene headings in the **Scene Navigator** and **Index Cards**:
+
+```
+[[sceneclr: red]]
+[[sceneclr: blue]]
+[[sceneclr: #ff5500]]
+```
+
+---
+
 ## Notes
 
-Inline notes wrapped in double brackets are visible in the editor but **hidden from exports**:
+Generic inline notes (without a `key:`) are still supported for general comments:
 
 ```
 [[Remember to add the stunt choreography here]]
-```
-
-### Color Markers
-
-A special Fount feature — notes containing color words are used by the **Scene Navigator** to tint the scene entry:
-
-```
-[[red]]
-[[blue]]
-[[yellow]]
-[[green]]
 ```
 
 ---

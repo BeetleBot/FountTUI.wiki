@@ -103,16 +103,30 @@ set auto_title_page
 
 ---
 
+## Departmental Asset Tracking
+
+Fount allows you to track production assets (Props, Cast, VFX, etc.) directly within your Fountain script using **Structured Metadata**. 
+
+Wrap a `key: value` pair in double brackets:
+```
+[[props: Flashlight, Map]]
+[[vfx: Glowing Eyes]]
+```
+
+These tags are indexed by the **X-Ray Breakdown Tab** (`/xray`, then tab `4`), allowing you to audit your script's production requirements scene by scene. See [[Fountain-Markup#Production-Tags-&-Metadata]] for the full list of supported keys.
+
+---
+
 ## Scene Navigator Colors
 
-A Fount-specific feature: you can add **color markers** to your scenes using notes:
+You can explicitly color scene headings in the **Scene Navigator** (`Ctrl+H`) and **Index Cards** (`Ctrl+I`) using the `sceneclr` tag:
 
 ```
 INT. THE BAR - NIGHT
-[[red]]
+[[sceneclr: red]]
 ```
 
-The Scene Navigator (`Ctrl+H`) will tint the scene entry with the specified color. Supported colors include `red`, `blue`, `yellow`, and `green`.
+Supported colors include standard names (`red`, `blue`, `green`, `yellow`, `magenta`, `cyan`, `white`) and hex codes (e.g., `#ff5500`).
 
 ---
 

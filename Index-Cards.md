@@ -56,10 +56,23 @@ Swapping cards **moves the actual scene content** in your script, not just the v
 
 | Shortcut | Action |
 |:---------|:-------|
-| `n` | **Add a new card** after the currently selected one |
-| `Delete` / `Backspace` | **Remove** the selected card (deletes the scene from the script) |
-| `Ctrl+Z` | **Undo** the last card operation |
+| `n` | **Add a new card** (Scene) after the selection |
+| `Shift+N` | **Add a new Section** after the selection |
+| `Delete` / `Backspace` | **Remove** the selected card |
+| `Ctrl+Z` | **Undo** the last operation |
 | `Ctrl+Shift+Z` | **Redo** |
+
+---
+
+## Visual Organization
+
+You can explicitly color individual cards by adding a [[Fountain-Markup#Scene-Coloring]] tag to the scene in the editor:
+
+```
+[[sceneclr: blue]]
+```
+
+The card in the grid will be tinted with the specified color, allowing you to visually group scenes by storyline, character arc, or production state.
 
 ---
 

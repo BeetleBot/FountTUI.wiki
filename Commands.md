@@ -83,6 +83,7 @@ All settings can be toggled with `/set [option]` or set explicitly with `/set [o
 | `/set autosave` | Toggle **Auto-Save** (30-second background saves) | On |
 | `/set autocomplete` | Toggle **Autocomplete** for characters and locations | On |
 | `/set autobreaks` | Toggle **Smart Page Breaks** (context-aware paragraph spacing) | On |
+| `/set productiontags` | Toggle **Production Tags** visibility in the editor | Off |
 
 ---
 

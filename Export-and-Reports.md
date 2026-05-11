@@ -82,8 +82,11 @@ A CSV file extracting all `[[notes]]` and `/* boneyard */` blocks:
 - Type (Note or Boneyard), Scene, Content
 
 ### Script Breakdown (`csv_breakdown`)
-A comprehensive CSV combining scene data with character appearances:
-- Scene Number, INT/EXT, Location, Time, Estimated Length, Characters in Scene
+A comprehensive production CSV combining scene structure with departmental requirements:
+- **Scene Info:** Number, INT/EXT, Location, Time, Estimated Length
+- **Production Assets:** Cast, Props, VFX, SFX, Wardrobe, Makeup, Music, and Custom Tags
+
+This report indexes all [[Fountain-Markup#Production-Tags-&-Metadata]] found in your script, providing a complete breakdown for department heads.
 
 ### Dialogue Only (`txt_dialogue`)
 A plain text file containing only character names, parentheticals, and dialogue — useful for actors learning their lines or for dialogue analysis.

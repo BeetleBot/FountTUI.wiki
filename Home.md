@@ -21,16 +21,6 @@ fount
 
 When you launch Fount with no arguments, you are greeted by the **Home Screen** — a dashboard where you can create new files, open existing ones, load the interactive tutorial, or pick up where you left off from your recent files.
 
----
-
-## ✨ Latest Highlights (v0.9.2)
-
-- **Official Winget Support**: Windows users can now install Fount with a single command: `winget install BeetleBot.Fount`.
-- **Structural Templates**: Start your script with a framework using the new "New file with Structure" option on the Home Screen.
-- **Courier Prime Sans**: Full support for the sans-serif variant of Courier Prime in the editor and exports.
-- **Improved UI Architecture**: Focused **Editor Modal** for a cleaner, more modular writing experience.
-
----
 
 ## Wiki Contents
 
