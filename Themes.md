@@ -129,7 +129,7 @@ item_dimmed = "#444466"
 section_header = "#0f3460"
 ```
 
-Save this file and restart Fount. Your theme will appear in the theme list and can be activated with `/theme my theme`.
+Save this file and restart Fount. Your theme will appear in the theme list. To activate it, use the command `/theme <name>` where `<name>` is the **name field** you defined inside the TOML file (not the filename).
 
 ### Color Format
 
