@@ -121,7 +121,7 @@ Fount has basic mouse support:
 - **Left click**: Place the cursor at the clicked position
 - **Click and drag**: Select text
 - **Scroll wheel**: Scroll the document up/down
-- **Click on Scene Navigator**: Jump to a scene in the sidebar
+- **Click on Scene Tree**: Jump to a scene in the sidebar
 
 ---
 

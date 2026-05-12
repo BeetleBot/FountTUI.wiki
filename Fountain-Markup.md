@@ -32,7 +32,7 @@ Add scene numbers with `#tags#` at the end:
 INT. THE VAULT - NIGHT #15#
 ```
 
-Scene numbers are recognized by the scene navigator and can be auto-generated with `/renum`.
+Scene numbers are recognized by the scene tree and can be auto-generated with `/renum`.
 
 ---
 
@@ -155,13 +155,13 @@ Sections provide structural organization (like chapters or acts). They are **not
 ### SCENE GROUP
 ```
 
-Fount uses sections in the **Scene Navigator** (`Ctrl+H`) to organize your screenplay's outline.
+Fount uses sections in the **Scene Tree** (`Ctrl+T`) to organize your screenplay's outline.
 
 ---
 
 ## Synopsis
 
-A line beginning with `=` is a synopsis. It appears in the Scene Navigator as a description under each scene but is **not printed** in exports:
+A line beginning with `=` is a synopsis. It appears in the Scene Tree as a description under each scene but is **not printed** in exports:
 
 ```
 = Beetle discovers the secret entrance.
@@ -186,7 +186,7 @@ Fount extends standard Fountain notes with **Structured Metadata**. Wrap a `key:
 | **Workflow** | `[[tags: Revised]]` | Custom categorization and state. |
 
 ### Scene Coloring
-Use the special `sceneclr` key to explicitly tint scene headings in the **Scene Navigator** and **Index Cards**:
+Use the special `sceneclr` key to explicitly tint scene headings in the **Scene Tree** and **Index Cards**:
 
 ```
 [[sceneclr: red]]

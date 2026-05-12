@@ -14,7 +14,7 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 | `Esc` | Back / Cancel | Close current mode, clear selection, or return to Normal |
 | `Ctrl+P` | Settings pane | Open the global settings menu |
 | `Ctrl+E` | Export pane | Open the export & reports menu |
-| `Ctrl+H` | Scene Navigator | Browse and jump to scenes |
+| `Ctrl+T` | Scene Tree | Browse and jump to scenes |
 | `Ctrl+L` | Ensemble | View character stats and scene frequency |
 | `Ctrl+S` | Quick Save | Save current buffer instantly |
 | `Ctrl+O` | Open File | Open the file picker |
@@ -79,7 +79,7 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 
 ## Mode-Specific Shortcuts
 
-### Scene Navigator (`Ctrl+H`)
+### Scene Tree (`Ctrl+T`)
 
 | Shortcut | Action |
 |:---------|:-------|

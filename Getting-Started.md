@@ -92,9 +92,9 @@ This works for:
 
 ---
 
-## Navigation: The Scene Navigator
+## Navigation: The Scene Tree
 
-Press `Ctrl+H` to open the Scene Navigator sidebar. 
+Press `Ctrl+T` or use /tree command to open the Scene Tree sidebar. 
 
 - **Live Preview**: As you move through the list with `Up`/`Down`, the main editor **automatically scrolls** to that scene in the background. This allows you to quickly peek at other parts of your script without committing to the jump.
 - **Sections & Synopses**: View sections (`# Act One`) and synopses (`= description`) directly in the sidebar to understand your story's flow at a glance. Synopses placed under sections are displayed just like synopses under scenes.

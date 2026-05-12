@@ -14,7 +14,7 @@ In Fountain, scene numbers are added with `#tag#` at the end of a scene heading:
 INT. THE VAULT - NIGHT #15#
 ```
 
-These numbers appear in the left margin of the editor (when `show_scene_numbers` is enabled) and in the Scene Navigator.
+These numbers appear in the left margin of the editor (when `show_scene_numbers` is enabled) and in the Scene Tree.
 
 ---
 
@@ -117,9 +117,9 @@ These tags are indexed by the **X-Ray Breakdown Tab** (`/xray`, then tab `4`), a
 
 ---
 
-## Scene Navigator Colors
+## Scene Tree Colors
 
-You can explicitly color scene headings in the **Scene Navigator** (`Ctrl+H`) and **Index Cards** (`Ctrl+I`) using the `sceneclr` tag:
+You can explicitly color scene headings in the **Scene Tree** (`Ctrl+T`) and **Index Cards** (`Ctrl+I`) using the `sceneclr` tag:
 
 ```
 INT. THE BAR - NIGHT
