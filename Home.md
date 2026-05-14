@@ -1,4 +1,4 @@
-# 🖋️ Fount — The Zen Screenplay Editor
+# 🖋️ Fount — Blockbusters in Terminal
 
 **Fount** is a minimal, distraction-free [Fountain](https://fountain.io/) screenplay editor built for writers who live in the terminal. Written in Rust, it combines raw performance with a "Zen Studio" aesthetic, giving you a writing experience that feels professional, focused, and deeply personal.
 
@@ -19,7 +19,7 @@ fount script_a.fountain script_b.fountain
 fount
 ```
 
-When you launch Fount with no arguments, you are greeted by the **Home Screen** — a dashboard where you can create new files, open existing ones, load the interactive tutorial, or pick up where you left off from your recent files.
+When you launch Fount with no arguments, you are greeted by the **Home Dashboard** — a full-screen landing page where you can create new files, open existing ones, load the interactive tutorial, or visit the Wiki and GitHub. Navigation is centered and supports `Tab` or `Arrow Keys` for selecting links.
 
 
 ## Wiki Contents
