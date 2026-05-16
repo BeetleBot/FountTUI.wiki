@@ -43,6 +43,15 @@ Once a search is active (matches are highlighted in yellow), use:
 When you reach the last match and press `Alt+Down`, the search **wraps around** to the first match. The status bar shows `Search Wrapped ( Match 1 of 7 )` to let you know you've cycled.
 
 > **Note:** Match navigation also works in Search Mode before you press Enter.
+>
+> ### Dynamic Shortcut Hints
+> Starting in **v0.9.9**, Fount provides dynamic shortcut hints in the status bar (bottom right) whenever a search is active. This ensures you always know how to navigate and replace matches without leaving the screen.
+>
+> - `Alt+↑↓ Navigate`
+> - `r Replace`
+> - `R Replace All`
+> 
+> These hints replace the standard "F1 Help" label to keep the UI clean and focused on your current task.
 
 ---
 

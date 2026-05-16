@@ -14,6 +14,8 @@ For example, `/sprint 15` starts a 15-minute sprint. When a sprint is active:
 - A **timer** appears in the status bar counting down
 - Your **starting word count** and **line count** are recorded
 - A flash notification appears when the sprint starts
+- **Concurrency Guard**: You cannot start a new sprint while one is already in progress. Use `/cancelsprint` if you need to restart.
+- **Focus Mode Support**: Sprints remain visible even in Focus Mode, using a minimalist, borderless style to keep you focused on the timer without visual clutter.
 
 ---
 
