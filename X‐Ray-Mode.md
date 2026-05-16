@@ -20,9 +20,13 @@ Shows every character in your screenplay ranked by dialogue volume:
 
 ---
 
-## Tab 2: Pacing Map
+## Tab 2: Pulse Axis (Pacing)
 
-Visualizes the **action vs. dialogue ratio** across your script, page by page. This helps you spot sections that are dialogue-heavy or action-heavy.
+Visualizes the **action vs. dialogue ratio** across your script using a symmetrical "Pulse Axis" layout:
+- **Central Spine** — Anchors Scene and Page numbers (`Scene#/Pg#`).
+- **Action Energy** — Grows to the **left** in teal block gradients.
+- **Dialogue Frequency** — Grows to the **right** in ivory block gradients.
+- **Climax Marker (󱐋)** — Identifies the peak of action intensity in your script.
 
 ---
 
