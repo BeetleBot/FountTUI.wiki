@@ -84,6 +84,7 @@ Every keyboard shortcut available in Fount, organized by category. Press `F1` at
 | Shortcut | Action |
 |:---------|:-------|
 | `Up` / `Down` | Navigate scenes |
+| `Tab` | Toggle section collapse |
 | `Enter` | Jump to the selected scene |
 | `Esc` | Close the navigator |
 
