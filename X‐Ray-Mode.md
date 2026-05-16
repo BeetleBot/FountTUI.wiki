@@ -1,60 +1,63 @@
-# X‐Ray Mode
+# X‐Ray Studio
 
-X-Ray mode gives you deep analytical insight into your screenplay's DNA — pacing, character dialogue distribution, and scene structure.
-
----
-
-## Entering X-Ray Mode
-
-Type `/xray` in the editor. Fount will analyze the entire script and present the data in four interactive tabs.
+X-Ray Studio is a high-performance analysis dashboard designed to give you deep insight into your screenplay's pacing, character dynamics, and production requirements.
 
 ---
 
-## Tab 1: Character Analysis
+## Entering X-Ray Studio
 
-Shows every character in your screenplay ranked by dialogue volume:
-- **Name** — The character's name
-- **Word Count** — Total words spoken
-- **Dialogue Lines** — Number of dialogue blocks
-- **Percentage** — Their share of the total dialogue
+Type `/xray` in the editor to open the studio. Fount will analyze your script in real-time and present the data across four specialized panes.
 
 ---
 
-## Tab 2: Pulse Axis (Pacing)
+## 1. Pulse (Pacing & Energy)
+The Pulse pane visualizes the "heartbeat" of your script by analyzing the balance between Action and Dialogue.
 
-Visualizes the **action vs. dialogue ratio** across your script using a symmetrical "Pulse Axis" layout:
-- **Central Spine** — Anchors Scene and Page numbers (`Scene#/Pg#`).
-- **Action Energy** — Grows to the **left** in teal block gradients.
-- **Dialogue Frequency** — Grows to the **right** in ivory block gradients.
-- **Climax Marker (󱐋)** — Identifies the peak of action intensity in your script.
-
----
-
-## Tab 3: Scene Analysis
-
-Lists every scene in your screenplay with estimated page counts. Scenes exceeding 3 pages are flagged to help you manage pacing and schedule length.
+- **Script Overview**: Key metrics including estimated runtime, total word count, and scene count.
+- **Narrative Balance**: A circular visualization showing the global ratio of Action vs. Dialogue across the entire script.
+- **Pacing By Scene**: A detailed, scrollable table listing every scene with visual percentage bars indicating the specific action/dialogue density for that scene.
 
 ---
 
-## Tab 4: Production Breakdown
+## 2. Ensemble (Character Balance)
+Ensemble helps you track character presence and interactions to ensure no one is getting lost in the shuffle.
 
-An interactive, two-pane dashboard for production auditing:
-- **Left Pane:** A scrollable list of all screenplay scenes.
-- **Right Pane:** A detailed breakdown of all production assets for the selected scene (Props, Cast, VFX, etc.).
-
-This tab indexes every [[Fountain-Markup#Production-Tags-&-Metadata]] you've added to your script, providing a granular look at departmental requirements.
+- **Character Shares**: A bar chart of the top 10 characters by dialogue volume, with an "Others" category to account for minor roles.
+- **Interaction Matrix**: A scrollable list showing how often specific pairs of characters appear in the same scene together.
+- **Balance Pie Chart**: A visualization of the dialogue distribution among your main cast.
 
 ---
 
-## Navigation
+## 3. Blueprint (Structural Audit)
+Blueprint provides a high-level view of your script's architecture.
+
+- **Scene Breakdown**: Lists every scene with its page count and a visual length bar.
+- **Structural Audit**: Automatically flags scenes exceeding 3 pages (marked with `(!)`) to help you identify potential pacing issues or scenes that might need trimming.
+
+---
+
+## 4. Inventory (Production Tags)
+Inventory is a powerful tool for production planning, indexing every production tag you've added to your script.
+
+- **By Scene (Left Pane)**: A breakdown of assets required for each specific scene.
+- **All Tags (Right Pane)**: A global inventory of all tracked assets (Props, Wardrobe, VFX, etc.) grouped by department.
+- **Navigation**: Use **Tab** to switch focus between the Scene and Global panes.
+
+---
+
+## Navigation & Controls
+
+X-Ray Studio uses a simplified navigation system to keep you focused on the data.
 
 | Shortcut | Action |
 |:---------|:-------|
-| `1` / `2` / `3` / `4` | Jump directly to Tab 1, 2, 3, or 4 |
-| `Left` / `Right` | Switch tabs |
-| `Up` / `Down` | Scroll data (Tabs 1-3) or Select scene (Tab 4) |
-| `PgUp` / `PgDn` | Fast scroll |
-| `Esc` / `q` | Close X-Ray and return to the editor |
+| `1` | Open Pulse (Pacing) |
+| `2` | Open Ensemble (Characters) |
+| `3` | Open Blueprint (Structure) |
+| `4` | Open Inventory (Production) |
+| `Tab` | Switch focus between panes (Inventory only) |
+| `Up` / `Down` | Scroll data in the active pane |
+| `Esc` | Return to the Editor |
 
 ---
 
