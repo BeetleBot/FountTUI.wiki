@@ -134,7 +134,7 @@ The help screen uses a **tabbed category layout** with color-coded key pills.
 | Shortcut | Action |
 |:---------|:-------|
 | `Arrow Keys` | Navigate between cards |
-| `Shift+Arrows` | Swap/reorder cards |
+| `Shift+Left/Right` | Swap/reorder cards horizontally |
 | `Enter` | Edit the selected card (heading → synopsis) |
 | `n` | Add a new card after the current one |
 | `Shift+N` | Add a new Section after the current one |

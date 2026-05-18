@@ -39,14 +39,14 @@ Press `Esc` at any point during editing to cancel.
 
 ## Reordering Scenes
 
-Hold `Shift` and use the arrow keys to **swap cards**:
+Hold `Shift` and use `Left` / `Right` arrows to **swap cards sequentially**:
 
 | Shortcut | Action |
 |:---------|:-------|
-| `Shift+Up` | Swap the selected card with the one above |
-| `Shift+Down` | Swap the selected card with the one below |
-| `Shift+Left` | Swap the selected card with the one to the left |
-| `Shift+Right` | Swap the selected card with the one to the right |
+| `Shift+Left` | Move/swap the selected card to the left (previous position) |
+| `Shift+Right` | Move/swap the selected card to the right (next position) |
+
+When you actively move a card using these shortcuts, the selected card is visually highlighted with a bold **Thick Border** and a glowing warning orange/yellow color, along with an explicit `[MOVING]` badge next to the scene title.
 
 Swapping cards **moves the actual scene content** in your script, not just the visual position.
 
