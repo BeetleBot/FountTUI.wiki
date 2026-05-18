@@ -27,13 +27,15 @@ Cards are laid out in a **3-column grid**, giving you a visual overview of your 
 
 ## Editing Cards
 
-Press `Enter` on any card to edit it:
+Press `Enter` on any card to open the spacious **Card Details & Outline Editor Modal**:
 
-1. **First, edit the heading.** The card's heading text appears in the input. Modify it and press `Enter`.
-2. **Then, edit the synopsis.** The synopsis text appears. Modify it and press `Enter`.
-3. The card is updated and the changes are reflected in your script immediately.
-
-Press `Esc` at any point during editing to cancel.
+1. **Structured Layout**: Displays the scene or section Heading at the top, followed by each individual Synopsis block as a vertically stacked form.
+2. **Field Navigation**: Use `Up` / `Down` arrow keys to highlight the desired field.
+3. **Editing a Field**: Press `Enter` to edit the selected field, type your changes, and press `Enter` again to save. Press `Esc` to cancel the edit.
+4. **Multi-Synopsis Management**:
+   - Press **`s`** to add a brand new blank synopsis field directly under the selection.
+   - Press **`d`** to delete the selected synopsis block.
+5. **Closing the Modal**: Press `Esc` while not actively writing to close the modal.
 
 ---
 

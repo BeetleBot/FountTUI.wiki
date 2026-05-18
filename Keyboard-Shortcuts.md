@@ -133,15 +133,24 @@ The help screen uses a **tabbed category layout** with color-coded key pills.
 
 | Shortcut | Action |
 |:---------|:-------|
-| `Arrow Keys` | Navigate between cards |
+| `Arrow Keys` | Navigate between cards (grid) |
 | `Shift+Left/Right` | Swap/reorder cards horizontally |
-| `Enter` | Edit the selected card (heading → synopsis) |
+| `Enter` | Open the spacious Card Details & Outline Editor Modal |
 | `n` | Add a new card after the current one |
 | `Shift+N` | Add a new Section after the current one |
 | `Delete` / `Backspace` | Remove the current card |
 | `Ctrl+Z` / `Ctrl+Shift+Z` | Undo / Redo changes |
 | `/` | Open the command palette |
 | `Esc` / `q` | Return to the editor at the selected scene |
+
+#### Inside Card Modal
+| Shortcut | Action |
+|:---------|:-------|
+| `Up` / `Down` | Navigate between Heading and Synopsis fields |
+| `Enter` | Toggle editing / saving the selected field |
+| `s` | Add a new Synopsis field directly below selection |
+| `d` | Delete the selected Synopsis field |
+| `Esc` | Cancel editing or Close the modal |
 
 ### Snapshots (`/snap`)
 
