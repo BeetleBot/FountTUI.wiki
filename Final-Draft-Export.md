@@ -53,8 +53,18 @@ The following categories are Fount-specific settings and are excluded from the e
 * `scenetype:`
 * `scenestatus:`
 
+## Export Configuration Options
+
+When exporting to Final Draft (FDX), you can customize the output using the following format-specific toggles:
+
+*   **Include Sections**: When enabled, outlines (`# Section Title`) are exported as Final Draft Navigator Outlines.
+*   **Include Synopses**: When enabled, scene synopses (`= Synopsis text`) are exported as Final Draft Synopsis elements.
+*   **Include Production Tags**: When enabled, production breakdown tags (e.g. `[[props: Gun]]`) are compiled into the native Final Draft Tag Registry database.
+*   **Title Page**: When enabled, Fount title page metadata is exported as a Final Draft Title Page.
+
 ## How to Export
 
 1. Open the export pane in Fount TUI.
-2. Select **fdx** as the export format.
-3. Save the file.
+2. Select **Final Draft (FDX)** as the export format.
+3. Toggle the format-specific options (Sections, Synopses, Production Tags, Title Page) as desired.
+4. Select **[ EXPORT SCREENPLAY ]** and save the file.
