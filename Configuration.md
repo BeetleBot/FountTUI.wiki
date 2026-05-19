@@ -95,17 +95,20 @@ set heading_spacing 2
 | `use_nerd_fonts` | **set** | Enable Nerd Font icons (file picker, etc.) |
 | `theme` | `"Adaptive"` | The active color theme |
 
-### PDF Export
+### PDF & Screenplay Export
 
 | Option | Default | Description |
 |:-------|:--------|:------------|
-| `paper_size` | `"a4"` | Paper size: `"a4"` or `"letter"` |
-| `force_scene_numbers` | **unset** | Force scene numbers in PDF even if not in source |
+| `paper_size` | `"a4"` | Paper size: `"a4"` or `"letter"` (PDF only) |
+| `force_scene_numbers` | **unset** | Force scene numbers in PDF even if not in source (PDF only) |
 | `export_bold_scene_headings` | **set** | Render scene headings in bold in PDF |
-| `export_format` | `"pdf"` | Default export format: `"pdf"`, `"fountain"` |
+| `export_format` | `"pdf"` | Default export format: `"pdf"`, `"fountain"`, `"fdx"` |
 | `report_format` | `"csv_scene"` | Default report format |
 | `include_title_page` | **set** | Include the title page in exports |
-| `export_font` | `"courier_prime"` | Document font: `"courier_prime"` or `"courier_prime_sans"` |
+| `export_font` | `"courier_prime"` | Document font: `"courier_prime"` or `"courier_prime_sans"` (PDF only) |
+| `export_sections` | **set** | Include section headings in exports (PDF, FDX, Fountain) |
+| `export_synopses` | **set** | Include synopses in exports (PDF, FDX, Fountain) |
+| `export_production_tags` | **set** | Include production breakdown tags in exports (FDX, Fountain) |
 
 ---
 

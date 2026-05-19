@@ -15,15 +15,16 @@ Contains formatting options for your script. Navigate with `Up`/`Down` and toggl
 
 | Option | Description |
 |:-------|:------------|
-| **Export Format** | Cycle between `PDF` and `Fountain` |
-| **Paper Size** | Toggle between `A4` and `Letter` |
-| **Document Font** | Toggle between `Courier Prime` and `Courier Prime Sans` |
-| **Bold Headings** | Toggle bold scene headings in PDF |
-| **Scene Numbers** | Toggle scene numbers on margins (`Export Only` or `Off`) |
-| **Include Sections** | Toggle structural sections (rendered in Bold) |
-| **Include Synopses** | Toggle synopses (rendered in Bold Italics) |
-| **Title Page** | Toggle inclusion of the title page |
-| **[ EXPORT ]** | Save the script via file picker |
+| **Export Format** | Cycle between `PDF`, `Fountain`, and `Final Draft (FDX)` |
+| **Paper Size** | Toggle between `A4` and `Letter` (PDF only) |
+| **Document Font** | Toggle between `Courier Prime` and `Courier Prime Sans` (PDF only) |
+| **Bold Headings** | Toggle bold scene headings (PDF only) |
+| **Scene Numbers** | Toggle scene numbers on margins (`Export Only` or `Off`) (PDF only) |
+| **Include Sections** | Toggle structural sections (PDF, FDX, and Fountain) |
+| **Include Synopses** | Toggle synopses (PDF, FDX, and Fountain) |
+| **Include Production Tags** | Toggle production breakdown tags (FDX and Fountain) |
+| **Title Page** | Toggle inclusion of the title page (PDF, FDX, and Fountain) |
+| **[ EXPORT SCREENPLAY ]** | Save the screenplay via file picker |
 
 > [!TIP]
 > Setting the **Document Font** to `Courier Prime Sans` will render the entire document (including Sections and Synopses) in the Sans-serif variant for a modern look.
@@ -55,7 +56,7 @@ Exports a properly formatted screenplay PDF with:
 
 ### Fountain
 
-Exports a clean `.fountain` file — useful for sharing with other Fountain-compatible editors or as a backup.
+Exports a clean `.fountain` file — useful for sharing with other Fountain-compatible editors or as a backup. Supports toggles to exclude/include sections, synopses, title pages, and production breakdown tags.
 
 ---
 
