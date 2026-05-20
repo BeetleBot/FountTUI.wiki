@@ -13,17 +13,15 @@ The modal is divided into two tabs: **1. Screenplay** and **2. Reports**. You ca
 ### 1. Screenplay Tab
 Contains formatting options for your script. Navigate with `Up`/`Down` and toggle/cycle with `Enter`/`Space`:
 
-| Option | Description |
-|:-------|:------------|
-| **Export Format** | Cycle between `PDF`, `Fountain`, and `Final Draft (FDX)` |
+| **Export Format** | Cycle between `PDF` and `Fountain` |
 | **Paper Size** | Toggle between `A4` and `Letter` (PDF only) |
 | **Document Font** | Toggle between `Courier Prime` and `Courier Prime Sans` (PDF only) |
 | **Bold Headings** | Toggle bold scene headings (PDF only) |
 | **Scene Numbers** | Toggle scene numbers on margins (`Export Only` or `Off`) (PDF only) |
-| **Include Sections** | Toggle structural sections (PDF, FDX, and Fountain) |
-| **Include Synopses** | Toggle synopses (PDF, FDX, and Fountain) |
-| **Include Production Tags** | Toggle production breakdown tags (FDX and Fountain) |
-| **Title Page** | Toggle inclusion of the title page (PDF, FDX, and Fountain) |
+| **Include Sections** | Toggle structural sections (PDF and Fountain) |
+| **Include Synopses** | Toggle synopses (PDF and Fountain) |
+| **Include Production Tags** | Toggle production breakdown tags (Fountain only) |
+| **Title Page** | Toggle inclusion of the title page (PDF and Fountain) |
 | **[ EXPORT SCREENPLAY ]** | Save the screenplay via file picker |
 
 > [!TIP]

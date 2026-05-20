@@ -19,7 +19,6 @@
 * [[Snapshots]]
 * [[Production Tools]]
 * [[Export and Reports]]
-* [[Final Draft Export]]
 
 **Customization**
 * [[Themes]]

@@ -102,13 +102,13 @@ set heading_spacing 2
 | `paper_size` | `"a4"` | Paper size: `"a4"` or `"letter"` (PDF only) |
 | `force_scene_numbers` | **unset** | Force scene numbers in PDF even if not in source (PDF only) |
 | `export_bold_scene_headings` | **set** | Render scene headings in bold in PDF |
-| `export_format` | `"pdf"` | Default export format: `"pdf"`, `"fountain"`, `"fdx"` |
+| `export_format` | `"pdf"` | Default export format: `"pdf"`, `"fountain"` |
 | `report_format` | `"csv_scene"` | Default report format |
 | `include_title_page` | **set** | Include the title page in exports |
 | `export_font` | `"courier_prime"` | Document font: `"courier_prime"` or `"courier_prime_sans"` (PDF only) |
-| `export_sections` | **set** | Include section headings in exports (PDF, FDX, Fountain) |
-| `export_synopses` | **set** | Include synopses in exports (PDF, FDX, Fountain) |
-| `export_production_tags` | **set** | Include production breakdown tags in exports (FDX, Fountain) |
+| `export_sections` | **set** | Include section headings in exports (PDF, Fountain) |
+| `export_synopses` | **set** | Include synopses in exports (PDF, Fountain) |
+| `export_production_tags` | **set** | Include production breakdown tags in exports (Fountain only) |
 
 ---
 
