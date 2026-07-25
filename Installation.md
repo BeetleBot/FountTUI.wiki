@@ -6,34 +6,17 @@ Fount can be installed on **Linux**, **macOS**, and **Windows**.
 
 ## Linux
 
-### Arch Linux (AUR)
-
-The fastest way on Arch-based distributions:
+Download the latest `Fount-Linux-x64-<version>.tar.gz` from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
 
 ```bash
-yay -S fount-bin
+tar -xzf Fount-Linux-x64-*.tar.gz
+sudo ./install.sh
 ```
 
-Or with `paru`:
+To uninstall:
 
 ```bash
-paru -S fount-bin
-```
-
-### Debian / Ubuntu
-
-Download the latest `.deb` package from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
-
-```bash
-sudo dpkg -i fount_vX.X.X_amd64.deb
-```
-
-### Fedora / RHEL / openSUSE
-
-Download the latest `.rpm` package from the [Releases](https://github.com/BeetleBot/FountTUI/releases) page:
-
-```bash
-sudo rpm -i fount-vX.X.X-1.x86_64.rpm
+sudo ./uninstall.sh
 ```
 
 ---
@@ -86,7 +69,7 @@ Works best with **Windows Terminal**. The legacy `cmd.exe` is not recommended.
 fount --version
 ```
 
-Should print: `fount 0.9.4`
+Should print: `fount 0.11.2`
 
 ---
 
